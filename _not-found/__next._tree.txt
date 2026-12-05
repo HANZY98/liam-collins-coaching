@@ -1,4 +1,4 @@
-:HL["/liam-collins-coaching/_next/static/chunks/39f9n7duhgauo.css","style"]
+:HL["/liam-collins-coaching/_next/static/chunks/10ninpvr3ry9g.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"WG0ZpjYGkhcEDoevtx2Cd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"n5o9eJmU3EuysI8r2syAY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
